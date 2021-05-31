@@ -29,7 +29,7 @@ This section assumes that you have already created the demo project with subproc
 
 1. Right-click on module project and select New->Tests Folder. This will add the "Tests" folder in the module project.
 
-[[images/image1.png]]
+[[images/image1.jpg]]
 
 
 2. Right-click on the Tests folder in Project Explorer and choose New -> Add Test File. Change the Test File name if needed and hit Next which will show the wizard with a list of Processes. Select the process having the Process Starter to be mocked.
