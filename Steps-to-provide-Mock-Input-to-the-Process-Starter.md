@@ -4,7 +4,7 @@
 
 ##  **Introduction**
 
-This document explains the steps for adding the Mock Input to the Process Starter with BusinessWorks 6.8.0 with the Maven Plugin 2.9.0. User will skip the execution r by adding the mock input  to the Event Source whose process is under Unit Testing. Assertion support will not be provided to the Event Source because Event Source creates BW Jobs continuously and also they are depend on third Party . Unit Testing is specific with a single job only So there is no point or use case to add the Assertions to the Event Source. Hence we are only providing Mock Input support to the Event Source.
+This document explains the steps for adding the Mock Input to the Process Starter with BusinessWorks 6.8.0 with the Maven Plugin 2.9.0. User will skip the execution by adding the mock input  to the Event Source whose process is under Unit Testing. Assertion support will not be provided to the Event Source because Event Source creates BW Jobs continuously and also they are depend on third Party . Unit Testing is specific with a single job only So there is no point or use case to add the Assertions to the Event Source. Hence we are only providing Mock Input support to the Event Source.
 
 
 ## **Pre-requisites**
@@ -25,7 +25,7 @@ https://maven.apache.org/download.cgi
 
 ## Adding Mock Input to Process Starter
 
-This section assumes that you have already created the demo project with subprocess which has the activities to be mocked.
+This section assumes that you have already created the demo project which has the Process Starter to be mocked.
 
 1. Right-click on module project and select New->Tests Folder. This will add the "Tests" folder in the module project.
 
