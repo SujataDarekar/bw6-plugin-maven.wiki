@@ -30,7 +30,7 @@ This section assumes that you have already created the demo project which has th
 
 2. Right-click on the Tests folder in Project Explorer and choose New -> Add Test File. Change the Test File name if needed and hit Next which will show the wizard with a list of Processes. Select the process having the Service to be mocked.
 
-[[images/MainProcessSupport.jpg]]
+[[images/AddTestFile.jpg]]
 
 
 
