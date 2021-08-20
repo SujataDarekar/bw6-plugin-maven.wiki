@@ -1,4 +1,4 @@
-Steps to Run Test Cases from ESM with Approach2:
+Steps to Run Test Cases from ESM :
 1. Right click on Parent Project in Which the shared Module added as POM dependency.
 2. Run “mvn test -DrunESMTest= true” goal. This will execute all the test cases from ESM which are added as POM dependencies
 3. To run TestSuite from ESM run the following command:
@@ -10,7 +10,7 @@ mvn site -DrunESMTest= true
 
 Limitation:
 1. If the Test Case from ESM fails while running the Unit Test via approach 2, then the customer needs to import the Shared Module Project into workspace. After that they need to change the fault data  and then publish it in .m2 repo and run the test case again.
-→ It is expected that customers should Test ESM while it is being developed by creating the dummy application.
+<br>→ It is expected that customers should Test ESM while it is being developed by creating the dummy application.
 Create Dummy application
 Generate POM for dummy application
 Add Shared Module Dependency using steps https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/SharedModule#shared-modules-with-maven
