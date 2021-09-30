@@ -49,7 +49,7 @@ This section assumes that you have already created the demo project which has th
 
 4. New "Tests " tab will be added in property section of activity which will have the "Input XML File" option to select the path of mock Input xml file
 
-[[images/InputXML.jpg]]
+[[images/TestNew.JPG]]
 
 
 
@@ -60,7 +60,7 @@ This section assumes that you have already created the demo project which has th
 2. Select the "Output" tab from the Job Data for Process Starter for which we need to generate the mock input file 
 3. Right click on the activity Name in Output tab and copy the data by selecting the option "Copy Values"
 
-[[images/CopyInput.jpg]]
+[[images/copyValues.jpg]]
 
 
 4. Paste the copied data into the XML file
